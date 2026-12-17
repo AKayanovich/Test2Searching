@@ -1,0 +1,14 @@
+/home/akaya/RiderProjects/Test2Searching/Test2Searching/obj/Debug/net10.0/Test2Searching.GeneratedMSBuildEditorConfig.editorconfig
+/home/akaya/RiderProjects/Test2Searching/Test2Searching/obj/Debug/net10.0/Test2Searching.AssemblyInfoInputs.cache
+/home/akaya/RiderProjects/Test2Searching/Test2Searching/obj/Debug/net10.0/Test2Searching.AssemblyInfo.cs
+/home/akaya/RiderProjects/Test2Searching/Test2Searching/obj/Debug/net10.0/Test2Searching.csproj.CoreCompileInputs.cache
+/home/akaya/RiderProjects/Test2Searching/Test2Searching/bin/Debug/net10.0/Test2Searching
+/home/akaya/RiderProjects/Test2Searching/Test2Searching/bin/Debug/net10.0/Test2Searching.deps.json
+/home/akaya/RiderProjects/Test2Searching/Test2Searching/bin/Debug/net10.0/Test2Searching.runtimeconfig.json
+/home/akaya/RiderProjects/Test2Searching/Test2Searching/bin/Debug/net10.0/Test2Searching.dll
+/home/akaya/RiderProjects/Test2Searching/Test2Searching/bin/Debug/net10.0/Test2Searching.pdb
+/home/akaya/RiderProjects/Test2Searching/Test2Searching/obj/Debug/net10.0/Test2Searching.dll
+/home/akaya/RiderProjects/Test2Searching/Test2Searching/obj/Debug/net10.0/refint/Test2Searching.dll
+/home/akaya/RiderProjects/Test2Searching/Test2Searching/obj/Debug/net10.0/Test2Searching.pdb
+/home/akaya/RiderProjects/Test2Searching/Test2Searching/obj/Debug/net10.0/Test2Searching.genruntimeconfig.cache
+/home/akaya/RiderProjects/Test2Searching/Test2Searching/obj/Debug/net10.0/ref/Test2Searching.dll
